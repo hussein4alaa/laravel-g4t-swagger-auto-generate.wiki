@@ -1,4 +1,5 @@
 **Configuration**
+
 The configuration of the "laravel-g4t-swagger-auto-generate" package plays a crucial role in defining how your API documentation is generated. The swagger.php configuration file, located in the config directory of the package, offers various options to customize the behavior of the Swagger documentation generation process. Let's dive into the available configuration options:
 
 
