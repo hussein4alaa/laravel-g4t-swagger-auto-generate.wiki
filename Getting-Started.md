@@ -12,9 +12,7 @@ To install the package, follow these steps:
 
 1- Open your terminal and navigate to your Laravel project's root directory.
 
-2- Run
-***
- the following command to install the package:
+2- Run the following command to install the package:
 
 `
 composer require hussein4alaa/laravel-g4t-swagger-auto-generate
@@ -26,15 +24,7 @@ composer require hussein4alaa/laravel-g4t-swagger-auto-generate
 php artisan vendor:publish --provider="Hussein4alaa\Swagger\SwaggerServiceProvider"
 `
 
-
-***
 Configure the package by editing the config/swagger.php file. This file allows you to define settings related to your API documentation.
-
-
-***
-
-***
-
 
 # **Configuration**
 
